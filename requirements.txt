@@ -1,0 +1,12 @@
+# Task 1 (Project Initialization) — lightweight CPU-only development dependencies.
+# Keep this file minimal; heavier libraries will be added only in the tasks that
+# require them, using CPU-compatible packages with no CUDA-specific configuration.
+
+pytest>=8.0,<9.0
+
+# Planned for future tasks (uncomment when those tasks begin):
+# numpy>=1.26,<3.0
+# torch>=2.2  # Use CPU-compatible build on local Windows machine
+# tiktoken>=0.7
+# safetensors>=0.4
+# transformers>=4.40  # Used only for reference numerical-parity verification
